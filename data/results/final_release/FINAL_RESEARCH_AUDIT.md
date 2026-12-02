@@ -1,5 +1,28 @@
 # Final Research Audit — Pre-Paper
 
+## Post-v1.0 validation update — 2026-10-14
+
+This section supersedes outdated review and testing status statements
+in the historical pre-paper audit below.
+
+- Research snapshot v1.0 is archived at commit 181883a.
+- Automated validation: 659 passed, 2 expected failures (xfail).
+- Human abstention review: 360 model outputs; 335 resolved binary
+  labels and 25 unresolved labels (20 AZ, 5 EN).
+- Initial reviewer agreement: 52.78%; Cohen's kappa = 0.284.
+- Abstention-rate bounds and exact paired McNemar sensitivity
+  results are archived under human_abstention_sensitivity/.
+- Reviewer independence and original annotation provenance have
+  not been independently authenticated.
+- Human-review conclusions remain conditional and exploratory.
+- External expert validation and final manuscript checks remain open.
+
+The earlier sections are retained as a historical research snapshot.
+They must not be interpreted as the latest validation status.
+
+---
+
+
 ## Status
 
 The core technical research pipeline is complete.

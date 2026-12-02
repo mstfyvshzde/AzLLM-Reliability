@@ -1,5 +1,23 @@
 # Pre-Paper Completion Checklist
 
+## Current status — 2026-10-14
+
+- [x] Research snapshot v1.0 archived on GitHub.
+- [x] Automated tests rerun: 659 passed, 2 xfailed.
+- [x] Human abstention sensitivity analysis archived.
+- [x] Initial reviewer agreement calculated: kappa = 0.284.
+- [x] All 25 unresolved abstention labels retained as uncertain.
+- [ ] Independently authenticate human-review provenance.
+- [ ] Obtain external expert validation where feasible.
+- [ ] Verify final manuscript tables against source results.
+- [ ] Prepare anonymized conference submission.
+
+The historical checklist below records earlier project milestones.
+Reported reviewer labels are not independently authenticated.
+
+---
+
+
 ## Completed
 
 - [x] Frozen benchmark v1.0
